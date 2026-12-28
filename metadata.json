@@ -1,0 +1,6 @@
+{
+  "name": "MAMAD CHAT",
+  "description": "Веб-мессенджер с регистрацией по логину и паролю, текстовыми и голосовыми сообщениями, аудио- и видеозвонками через WebSockets и WebRTC.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
